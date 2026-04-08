@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy 1 Year & 5 Months My Love 💙</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating Hearts -->
+  <div class="floating-hearts"></div>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="mini-text">for my favorite person ♡</p>
+      <h1>Happy 1 Year & 5 Months, My Love 💙</h1>
+      <p class="hero-subtext">
+        A little website made with all my love, just for you.
+      </p>
+
+      <div class="hero-buttons">
+        <button class="btn primary" onclick="openLetter()">Open Love Letter 💌</button>
+        <button class="btn secondary" onclick="scrollToMemories()">See Our Memories 📸</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Love Letter Modal -->
+  <div class="modal" id="loveModal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeLetter()">&times;</span>
+      <h2>To My Love 💖</h2>
+      <p>
+        Thank you for being my safe place, my happiness, and my favorite person.
+        Every moment with you feels so special, and every month with you reminds me
+        how lucky I am to have you. It has already been 1 year and 5 beautiful months,
+        and I still choose you every single day. No matter how much time passes,
+        I will always love you endlessly. 💙
+      </p>
+    </div>
+  </div>
+
+  <!-- Quick Love Stats -->
+  <section class="stats-section">
+    <div class="stat-card">
+      <h3>1 Year</h3>
+      <p>Together</p>
+    </div>
+    <div class="stat-card">
+      <h3>5 Months</h3>
+      <p>And Still Growing</p>
+    </div>
+    <div class="stat-card">
+      <h3>∞</h3>
+      <p>Love for You</p>
+    </div>
+  </section>
+
+  <!-- Memory Cards Section -->
+  <section class="memories-section" id="memories">
+    <div class="section-title">
+      <p class="section-mini">our little moments</p>
+      <h2>Memory Board 📸</h2>
+    </div>
+
+    <div class="memory-grid">
+      <div class="memory-card" onclick="openMemory('Our sweetest memory together 💖')">
+        <img src="images/memories 1.jpg" alt="Memory 1">
+        <div class="memory-caption">Our Sweet Moment ✨</div>
+      </div>
+
+      <div class="memory-card" onclick="openMemory('Every photo with you feels like home 💙')">
+        <img src="images/memo 5.jpg" alt="Memory 2">
+        <div class="memory-caption">You & Me Forever 🌙</div>
+      </div>
+
+      <div class="memory-card" onclick="openMemory('A memory I will always keep in my heart 💌')">
+        <img src="images/memo 2.jpg" alt="Memory 3">
+        <div class="memory-caption">My Favorite Day 🎀</div>
+      </div>
+
+      <div class="memory-card" onclick="openMemory('Every second with you is unforgettable 🥺')">
+        <img src="images/memo 4.jpg" alt="Memory 4">
+        <div class="memory-caption">Love in Every Frame 💞</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popup Message -->
+  <div class="memory-popup" id="memoryPopup">
+    <div class="popup-box">
+      <span class="close-btn" onclick="closeMemoryPopup()">&times;</span>
+      <h3>Special Memory 💙</h3>
+      <p id="memoryText"></p>
+    </div>
+  </div>
+
+  <!-- Relationship Timeline -->
+  <section class="timeline-section">
+    <div class="section-title">
+      <p class="section-mini">our journey together</p>
+      <h2>1 Year & 5 Months of Love 🗓️</h2>
+    </div>
+
+    <div class="timeline-cards">
+      <div class="timeline-card active">
+        <span>Today</span>
+        <h3>1 Year & 5 Months 💙</h3>
+        <p>More than a year of love, memories, growth, and choosing each other every day.</p>
+      </div>
+
+      <div class="timeline-card" onclick="showSweetAlert()">
+        <span>Click Me</span>
+        <h3>Surprise Note ✨</h3>
+        <p>Tap here for a sweet reminder.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Countdown -->
+  <section class="countdown-section">
+    <div class="section-title">
+      <p class="section-mini">waiting for our next monthsary</p>
+      <h2>Next Monthsary Countdown ⏳</h2>
+    </div>
+    <div id="countdown" class="countdown-box">Loading...</div>
+  </section>
+
+  <!-- Reasons Section -->
+  <section class="reasons-section">
+    <div class="section-title">
+      <p class="section-mini">little reasons</p>
+      <h2>Why I Love You 💌</h2>
+    </div>
+
+    <div class="reasons-grid">
+      <div class="reason-card">You make everything feel lighter 🌸</div>
+      <div class="reason-card">You are my comfort and peace 🌙</div>
+      <div class="reason-card">Your smile is my favorite view 💖</div>
+      <div class="reason-card">You make ordinary days magical ✨</div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Made with love for my one and only 💙 | 1 Year & 5 Months and forever more</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
